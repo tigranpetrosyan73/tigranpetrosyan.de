@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tigran Petrosyan – IT-Beratung &amp; Webentwicklung</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Maßgeschneiderte Websites, digitale Prozessoptimierung und IT-Lösungen für kleine Unternehmen und Selbstständige in Norderstedt und Hamburg." />
+  <link rel="canonical" href="https://www.tigranpetrosyan.de/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tigran Petrosyan" />
+
+  <!-- OpenGraph für WhatsApp, LinkedIn & Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="Tigran Petrosyan – IT-Dienstleistungen &amp; Webdesign" />
+  <meta property="og:title" content="Tigran Petrosyan – IT-Dienstleistungen &amp; Webdesign in Norderstedt" />
+  <meta property="og:description" content="Schnelle, maßgeschneiderte Websites ohne laufende Baukasten-Gebühren sowie pragmatische IT-Hilfe für kleine Unternehmen und Selbstständige." />
+  <meta property="og:url" content="https://www.tigranpetrosyan.de/" />
+
+  <!-- Lokale Strukturdaten für Google (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Tigran Petrosyan – IT-Dienstleistungen & Webdesign",
+    "url": "https://www.tigranpetrosyan.de/",
+    "telephone": "+49 178 2981718",
+    "email": "kontakt.tigranpetrosyan@gmail.com",
+    "priceRange": "€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Am Hallenbad 3",
+      "postalCode": "22850",
+      "addressLocality": "Norderstedt",
+      "addressRegion": "Schleswig-Holstein",
+      "addressCountry": "DE"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Norderstedt" },
+      { "@type": "City", "name": "Hamburg" }
+    ],
+    "knowsAbout": [
+      "Webdesign",
+      "Webentwicklung",
+      "Lokales SEO",
+      "Website-Migration",
+      "IT-Beratung"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Navigation */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .logo-subtitle {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+      margin-top: 0.15rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 5rem 0 4rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 640px;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      padding: 0.8rem 1.5rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline {
+      display: block;
+      text-align: center;
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      font-weight: 600;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    /* Sektionen */
+    section {
+      padding: 4rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      max-width: 65ch;
+      line-height: 1.6;
+    }
+
+    /* === Leistungspakete === */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .package-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .package-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25), 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .package-badge {
+      position: absolute;
+      top: -0.75rem;
+      right: 1.25rem;
+      background: var(--accent);
+      color: #0f172a;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .package-tag {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
+    }
+
+    .package-card h3 {
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .package-desc {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .package-price {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .package-price span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .package-features {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-bottom: 1.75rem;
+      flex-grow: 1;
+    }
+
+    .package-features li {
+      position: relative;
+      padding-left: 1.35rem;
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .package-features li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .package-card .btn {
+      display: block;
+      text-align: center;
+    }
+
+    .tax-note {
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Karten-Grid (Projekte) */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* === Über mich (2 Spalten: Text links, Highlight-Box rechts) === */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .about-text p {
+      line-height: 1.7;
+    }
+
+    .about-text p + p {
+      margin-top: 1rem;
+    }
+
+    .about-highlights {
+      list-style: none;
+      margin: 0;
+      padding: 1.5rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: grid;
+      gap: 1rem;
+    }
+
+    .about-highlights li {
+      position: relative;
+      padding-left: 1.4rem;
+      line-height: 1.5;
+    }
+
+    .about-highlights li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #38bdf8;
+      font-weight: 700;
+    }
+
+    /* === Ablauf in 3 Karten nebeneinander === */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      padding: 1.75rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.2rem;
+      height: 2.2rem;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .step-card h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .step-card p {
+      margin: 0;
+      line-height: 1.6;
+      color: var(--muted, #cbd5e1);
+      font-size: 0.95rem;
+    }
+
+    /* Kontakt & Rechtliches */
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 2rem;
+    }
+
+    .contact-box p + p {
+      margin-top: 0.5rem;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .legal {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .legal h3 {
+      color: var(--text);
+      font-size: 1rem;
+      margin: 1.5rem 0 0.4rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    footer a {
+      color: var(--muted);
+      margin: 0 0.75rem;
+    }
+
+    /* === Smartphone & Tablet === */
+    @media (max-width: 850px) {
+      .packages-grid,
+      .about-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">
+  <div>Tigran <span>Petrosyan</span></div>
+  <small class="logo-subtitle">IT-Dienstleistungen &amp; Webdesign</small>
+</a>
+        <ul class="nav-links">
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#projekte">Projekte</a></li>
+          <li><a href="#ueber-mich">Über mich</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero-Bereich -->
+    <section class="hero" style="border-top: none;">
+      <span class="badge">IT-Services &amp; Webentwicklung • Norderstedt &amp; Remote</span>
+      <h1>Klare digitale Lösungen ohne laufenden Ballast.</h1>
+      <p>
+        Ich entwickle schnelle, wartungsarme Websites und schlanke Software-Lösungen für kleine Unternehmen, Praxen und Selbstständige – verständlich erklärt und sauber umgesetzt.
+      </p>
+      <a href="#kontakt" class="btn">Unverbindlich anfragen</a>
+    </section>
+
+    <!-- Leistungen & Pakete -->
+    <section id="leistungen">
+      <h2>Leistungen &amp; Pakete</h2>
+      <p class="section-intro">
+        Transparente Festpreise ohne laufende Baukasten-Gebühren – maßgeschneidert für Ihren Betrieb.
+      </p>
+
+      <div class="packages-grid">
+        <!-- Paket 1 -->
+        <article class="package-card">
+          <span class="package-tag">Starter</span>
+          <h3>Digitale Visitenkarte</h3>
+          <p class="package-desc">Ideal für Gründer, Handwerker und Selbstständige ohne eigene Website.</p>
+          <div class="package-price"><span>ab</span> 249 €</div>
+          <ul class="package-features">
+            <li>Moderner One-Pager (individuell programmiert, kein Baukasten)</li>
+            <li>Optimiert für Smartphone, Tablet &amp; Desktop</li>
+            <li>Direkt-Kontakt per E-Mail, Telefon &amp; WhatsApp</li>
+            <li>Rechtssicheres Impressum &amp; Datenschutz</li>
+            <li>Basis-SEO &amp; Einrichtung Ihrer Wunschdomain</li>
+          </ul>
+          <a href="mailto:kontakt.tigranpetrosyan@gmail.com?subject=Anfrage%3A%20Paket%20Digitale%20Visitenkarte" class="btn-outline">Unverbindlich anfragen</a>
+        </article>
+
+        <!-- Paket 2 (Empfohlen) -->
+        <article class="package-card featured">
+          <span class="package-badge">Beliebteste Wahl</span>
+          <span class="package-tag">Business</span>
+          <h3>Business-Auftritt</h3>
+          <p class="package-desc">Für lokale Unternehmen, Praxen und Dienstleister mit klarem Wachstumskurs.</p>
+          <div class="package-price"><span>ab</span> 449 €</div>
+          <ul class="package-features">
+            <li>Mehrseitige Website (bis zu 5 Unterseiten)</li>
+            <li>Individuelles Design passend zu Ihrem Betrieb</li>
+            <li>Lokales SEO für Ihre Region (Norderstedt / Hamburg)</li>
+            <li>Einrichtung &amp; Optimierung Ihres Google Unternehmensprofils</li>
+            <li>Maximale Ladegeschwindigkeit &amp; DSGVO-Konformität</li>
+          </ul>
+          <a href="mailto:kontakt.tigranpetrosyan@gmail.com?subject=Anfrage%3A%20Paket%20Business-Auftritt" class="btn">Unverbindlich anfragen</a>
+        </article>
+
+        <!-- Paket 3 -->
+        <article class="package-card">
+          <span class="package-tag">Flexibel</span>
+          <h3>Relaunch &amp; IT-Service</h3>
+          <p class="package-desc">Für bestehende Websites, technische Umzüge oder gezielte IT-Unterstützung.</p>
+          <div class="package-price"><span>ab</span> 149 €</div>
+          <ul class="package-features">
+            <li>Modernisierung &amp; Mobil-Optimierung bestehender Seiten</li>
+            <li>Sauberes Website-Offboarding, Backup &amp; Domain-Umzug</li>
+            <li>Einbindung von Terminbuchungs- oder Zahlungsfunktionen</li>
+            <li>Technischer Support vor Ort (Norderstedt) oder remote</li>
+            <li>Transparente Abrechnung nach vorherigem Festangebot</li>
+          </ul>
+          <a href="mailto:kontakt.tigranpetrosyan@gmail.com?subject=Anfrage%3A%20Relaunch%20%26%20IT-Service" class="btn-outline">Unverbindlich anfragen</a>
+        </article>
+      </div>
+
+      <p class="tax-note">
+        Alle angegebenen Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.
+      </p>
+    </section>
+
+    <!-- Projekte / Referenzen -->
+    <section id="projekte">
+      <h2>Ausgewählte Projekte</h2>
+      <p class="section-intro">Einblicke in umgesetzte Web- und Softwareprojekte aus Praxis und Studium.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Unternehmenswebsite &amp; Migration</h3>
+          <p>Technische Bereinigung, strukturierte Inhaltsübernahme und sauberes Offboarding einer bestehenden WordPress-Präsenz inkl. Domain- und Hosting-Umstellung.</p>
+        </div>
+        <div class="card">
+          <h3>Statische Portfolio-Architektur</h3>
+          <p>Entwicklung einer schlanken, DSGVO-konformen HTML/CSS-Website ohne externe Tracker oder Baukasten-Abhängigkeiten – optimiert für maximale Ladezeit.</p>
+        </div>
+        <div class="card">
+          <h3>Software- &amp; Automatisierungstools</h3>
+          <p>Entwicklung maßgeschneiderter Desktop- und Skript-Lösungen in C# und Python im Rahmen des Informatikstudiums an der TH Lübeck.</p>
+        </div>
+      </div>
+
+      <div style="margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Live-Konzept-Demos zum Ausprobieren</h3>
+        <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem;">
+          Klicken Sie in zwei beispielhafte Branchen-Entwürfe, um Ladezeit, Aufbau und Mobil-Darstellung direkt zu testen:
+        </p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="demos/handwerk.html" class="btn-outline" style="display: inline-block;">Demo ansehen: Handwerksbetrieb &rarr;</a>
+          <a href="demos/praxis.html" class="btn-outline" style="display: inline-block;">Demo ansehen: Praxis &amp; Beratung &rarr;</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Sektion: Über mich -->
+    <section id="ueber-mich">
+      <h2>Über mich</h2>
+      <p class="section-intro">
+        Persönliche Web- und IT-Unterstützung direkt aus Norderstedt – unkompliziert, modern und auf Augenhöhe.
+      </p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Mein Name ist <strong>Tigran Petrosyan</strong>. Als Wirtschaftsinformatik-Student mit Sitz in Norderstedt unterstütze ich lokale Unternehmen, Handwerksbetriebe und Selbstständige dabei, im Internet professionell und zeitgemäß aufzutreten.
+          </p>
+          <p>
+            Viele kleinere Betriebe stehen vor demselben Problem: Entweder ist die bestehende Website veraltet und auf dem Smartphone kaum lesbar, oder große Agenturen rufen für einfache Lösungen hohe monatliche Pauschalen auf. Genau hier setze ich an: Ich entwickle schlanke, schnelle und rechtssichere Websites ohne unnötigen Ballast – mit festen, transparenten Preisen und einem direkten Ansprechpartner vor Ort in Norderstedt und der Metropolregion Hamburg. Zusätzlich unterstütze ich bei allen technischen Fragen rund um Domain, SSL-Verschlüsselung, geschäftliche E-Mail-Adressen und die laufende Pflege.
+          </p>
+        </div>
+        <ul class="about-highlights">
+          <li><strong>Direkter Kontakt:</strong> Ein fester Ansprechpartner statt anonymer Hotline</li>
+          <li><strong>Moderne Technik:</strong> Schnelle Ladezeiten &amp; saubere Darstellung auf jedem Smartphone</li>
+          <li><strong>Klare Konditionen:</strong> Transparente Festpreise ohne laufende Baukasten-Bindung</li>
+          <li><strong>Rundum-Einrichtung:</strong> Unterstützung bei Domain, SSL, E-Mail &amp; technischen Fragen</li>
+          <li><strong>Regional verwurzelt:</strong> Persönliche Abstimmung in Norderstedt &amp; Umgebung</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sektion: Ablauf -->
+    <section id="ablauf">
+      <h2>So läuft die Zusammenarbeit ab</h2>
+      <p class="section-intro">
+        In drei klaren Schritten zu Ihrem neuen Internetauftritt – ohne technischen Aufwand für Sie.
+      </p>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Kostenloses Erstgespräch</h3>
+          <p>
+            Wir besprechen kurz telefonisch, per E-Mail oder vor Ort in Norderstedt, was Sie benötigen. Anschließend erhalten Sie ein transparentes Festpreis-Angebot.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Entwurf &amp; Abstimmung</h3>
+          <p>
+            Auf Basis Ihrer Texte und Bilder erstelle ich einen ersten modernen Entwurf. Ihre Änderungswünsche arbeiten wir gemeinsam in bis zu zwei Korrekturschleifen ein.
+          </p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Fertigstellung &amp; Go-Live</h3>
+          <p>
+            Nach Ihrer Freigabe richte ich Domain, SSL-Verschlüsselung und rechtliche Pflichtseiten ein – und Ihre neue Website geht startklar online.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <div class="contact-box">
+        <p style="margin-bottom: 1rem;">Sie planen ein neues Projekt oder möchten Ihre bestehende Website modernisieren? Schreiben Sie mir gerne eine kurze Nachricht:</p>
+        <p><strong>E-Mail:</strong> <a href="mailto:kontakt.tigranpetrosyan@gmail.com?subject=Projektanfrage">kontakt.tigranpetrosyan@gmail.com</a></p>
+        <p><strong>Telefon:</strong> <a href="tel:+491782981718">+49 178 2981718</a></p>
+        <p><strong>Standort:</strong> Norderstedt (Region Hamburg / Schleswig-Holstein &amp; bundesweit remote)</p>
+      </div>
+    </section>
+
+    <!-- Impressum & Datenschutz (Pflichtangaben) -->
+    <section id="rechtliches" class="legal">
+      <h2>Impressum &amp; Datenschutz</h2>
+
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>
+        Tigran Petrosyan<br />
+        Einzelunternehmen (IT-Dienstleistungen &amp; Webentwicklung)<br />
+        Am Hallenbad 3<br />
+        22850 Norderstedt
+      </p>
+
+      <h3>Kontakt</h3>
+      <p>
+        E-Mail: kontakt.tigranpetrosyan@gmail.com<br />
+        Telefon: +49 178 2981718
+      </p>
+
+      <h3>Umsatzsteuer-Hinweis</h3>
+      <p>Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).</p>
+
+      <h3>Datenschutz-Kurzhinweis</h3>
+      <p>
+        Diese Website verwendet keine Cookies, keine Analyse-Tools und keine externen Schriftarten-Server. Beim Aufruf der Seite werden technisch bedingt Server-Logfiles (z. B. IP-Adresse, Zeitpunkt des Zugriffs) durch den Hosting-Anbieter (GitHub Pages) verarbeitet, um die Auslieferung der Website sicherzustellen (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>&copy; 2026 Tigran Petrosyan</span>
+      <a href="#rechtliches">Impressum</a>
+      <a href="#rechtliches">Datenschutz</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konzept-Demo: Praxis für Physiotherapie &amp; Prävention</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    :root {
+      --bg: #f0fdf4;
+      --surface: #ffffff;
+      --text: #14532d;
+      --muted: #3f624d;
+      --primary: #0d9488;
+      --border: #ccfbf1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .demo-banner {
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 0.85rem;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .demo-banner a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand { font-weight: 700; font-size: 1.2rem; }
+    .brand span { color: var(--primary); }
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .hero { padding: 4.5rem 0 3.5rem; }
+    .tag {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #0f766e;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 2.75rem);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 600px;
+      margin-bottom: 1.75rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      padding: 1.5rem 0 3.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.6rem;
+    }
+    .card h2 { font-size: 1.12rem; margin-bottom: 0.45rem; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .info-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.75rem;
+      margin-bottom: 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-banner">
+    <span>Konzept-Demo (Praxis &amp; Beratung) • Gestaltet von Tigran Petrosyan</span>
+    <a href="../index.html#projekte">&larr; Zurück zu tigranpetrosyan.de</a>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">Physio<span>Nord</span> Norderstedt</div>
+      <a href="#termin" class="btn">Termin vereinbaren</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">Alle Kassen &amp; Privat &bull; Barrierefreier Zugang</span>
+      <h1>Individuelle Physiotherapie für mehr Beweglichkeit im Alltag.</h1>
+      <p>
+        In ruhiger Atmosphäre nehmen wir uns Zeit für eine gezielte Behandlung – mit klaren Therapieplänen und unkomplizierter Terminvergabe.
+      </p>
+      <a href="#termin" class="btn">Wunschtermin anfragen</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Krankengymnastik &amp; Manuelle Therapie</h2>
+        <p>Gezielte Mobilisation und Schmerzlinderung bei Rücken-, Gelenk- und Muskelbeschwerden.</p>
+      </div>
+      <div class="card">
+        <h2>Rehabilitation nach OP</h2>
+        <p>Strukturierter Wiederaufbau von Kraft und Belastbarkeit nach Sportverletzungen oder Eingriffen.</p>
+      </div>
+      <div class="card">
+        <h2>Prävention &amp; Arbeitsplatz</h2>
+        <p>Vorbeugende Übungsprogramme gegen Verspannungen bei sitzender Bürotätigkeit.</p>
+      </div>
+    </section>
+
+    <section id="termin" class="info-bar">
+      <div>
+        <h2 style="font-size: 1.25rem; margin-bottom: 0.3rem;">Sprechzeiten: Mo – Fr 08:00 – 18:30 Uhr</h2>
+        <p style="color: var(--muted); font-size: 0.94rem;">Direkt erreichbar per Telefon oder Online-Anfrage – auch auf dem Smartphone übersichtlich.</p>
+      </div>
+      <a href="../index.html#kontakt" class="btn">Ähnliche Praxis-Website anfragen &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Muster-Website (Konzept-Demo) &bull; Umsetzung durch <strong>Tigran Petrosyan – IT-Dienstleistungen &amp; Webdesign</strong>
+    </div>
+  </footer>
+
+</body>
+</html>

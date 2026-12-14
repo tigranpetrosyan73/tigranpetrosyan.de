@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konzept-Demo: Elektro &amp; Haustechnik Alstertal</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #d97706;
+      --primary-dark: #b45309;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .demo-banner {
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 0.85rem;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .demo-banner a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand { font-weight: 800; font-size: 1.2rem; color: var(--text); }
+    .brand span { color: var(--primary); }
+    .call-btn {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.65rem 1.2rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #fef3c7;
+      color: var(--primary-dark);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-bottom: 1.75rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem 0 4rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .cta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 2rem;
+      margin-bottom: 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-banner">
+    <span>Konzept-Demo (Handwerksbetrieb) • Gestaltet von Tigran Petrosyan</span>
+    <a href="../index.html#projekte">&larr; Zurück zu tigranpetrosyan.de</a>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">Alstertal <span>Elektrotechnik</span></div>
+      <a href="#kontakt" class="call-btn">Notdienst &amp; Anfrage: 040 / 123 456 78</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">Meisterbetrieb • Norderstedt &amp; Hamburg Nord</span>
+      <h1>Zuverlässige Elektroinstallationen für Haus &amp; Gewerbe.</h1>
+      <p>
+        Von der modernen Wallbox über Smart-Home-Lösungen bis zum schnellen Störungsdienst – pünktlich, sauber und zu transparenten Konditionen.
+      </p>
+      <a href="#kontakt" class="call-btn">Kostenlosen Rückruf anfordern</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Wallbox &amp; E-Mobilität</h2>
+        <p>Fachgerechte Planung, Installation und Anmeldung Ihrer Ladestation für Zuhause oder Firmenparkplätze.</p>
+      </div>
+      <div class="card">
+        <h2>Altbausanierung &amp; Zähler</h2>
+        <p>Erneuerung veralteter Sicherungskästen, Leitungsnetze und Beleuchtungskonzepte nach aktuellen VDE-Normen.</p>
+      </div>
+      <div class="card">
+        <h2>E-Check &amp; Wartung</h2>
+        <p>Gesetzlich anerkannte Sicherheitsprüfung elektrischer Anlagen für Privathaushalte, Vermieter und Betriebe.</p>
+      </div>
+    </section>
+
+    <section id="kontakt" class="cta-box">
+      <div>
+        <h2 style="font-size: 1.3rem; margin-bottom: 0.35rem;">Direkter Draht zum Meisterbetrieb</h2>
+        <p style="color: var(--muted); font-size: 0.95rem;">Einsatzgebiet: Norderstedt, Poppenbüttel, Langenhorn &amp; Umgebung.</p>
+      </div>
+      <a href="../index.html#kontakt" class="call-btn">Ähnliche Website anfragen &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Muster-Website (Konzept-Demo) &bull; Umsetzung durch <strong>Tigran Petrosyan – IT-Dienstleistungen &amp; Webdesign</strong>
+    </div>
+  </footer>
+
+</body>
+</html>
