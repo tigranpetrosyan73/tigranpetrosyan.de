@@ -5,105 +5,295 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Datenschutzerklärung – Tigran Petrosyan</title>
   <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 2rem 1.25rem;
-      color: #1f2937;
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #334155;
     }
-    h1 { font-size: 1.75rem; margin-bottom: 1.5rem; }
-    h2 { font-size: 1.2rem; margin-top: 1.75rem; }
-    h3 { font-size: 1rem; margin-top: 1.25rem; }
-    a { color: #2563eb; }
-    .back { display: inline-block; margin-bottom: 1.5rem; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .logo-subtitle {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+      margin-top: 0.15rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    main {
+      padding: 3.5rem 0 4.5rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .legal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 2.25rem;
+    }
+
+    .legal-card h1 {
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 1.5rem;
+    }
+
+    .legal-card h2 {
+      font-size: 1.2rem;
+      color: var(--text);
+      margin: 2rem 0 0.6rem;
+    }
+
+    .legal-card h3 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin: 1.25rem 0 0.4rem;
+    }
+
+    .legal-card p,
+    .legal-card li {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .legal-card p + p {
+      margin-top: 0.75rem;
+    }
+
+    .legal-card ul {
+      margin: 0.5rem 0 0 1.25rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .legal-card a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .legal-card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    footer a {
+      color: var(--muted);
+      margin: 0 0.75rem;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 600px) {
+      .legal-card {
+        padding: 1.5rem;
+      }
+    }
   </style>
 </head>
 <body>
-  <a class="back" href="index.html">← Zurück zur Startseite</a>
 
-  <h1>Datenschutzerklärung</h1>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="index.html">
+          <div>Tigran <span>Petrosyan</span></div>
+          <div class="logo-subtitle">IT-Dienstleistungen &amp; Webdesign</div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">← Zurück zur Startseite</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-<h2>1. Verantwortlicher</h2>
-<p>
-  Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br>
-  <strong>Tigran Petrosyan</strong><br>
-  IT-Dienstleistungen &amp; Webdesign (Einzelunternehmen)<br>
-  Am Hallenbad 3<br>
-  22850 Norderstedt, Deutschland<br>
-  E-Mail: <a href="mailto:kontakt@tigranpetrosyan.de">kontakt@tigranpetrosyan.de</a><br>
-  Website: <a href="https://www.tigranpetrosyan.de">https://www.tigranpetrosyan.de</a>
-</p>
+  <main>
+    <div class="container">
+      <div class="legal-card">
+        <h1>Datenschutzerklärung</h1>
 
-<h2>2. Allgemeine Hinweise zur Datenverarbeitung</h2>
-<p>
-  Wir nehmen den Schutz Ihrer personenbezogenen Daten sehr ernst. Personenbezogene Daten sind alle Daten,
-  mit denen Sie persönlich identifiziert werden können (z. B. Name, Anschrift, E-Mail-Adresse oder IP-Adresse).
-  Die Verarbeitung erfolgt ausschließlich im Rahmen der gesetzlichen Vorschriften der DSGVO sowie des
-  Bundesdatenschutzgesetzes (BDSG).
-</p>
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br>
+          <strong>Tigran Petrosyan</strong><br>
+          IT-Dienstleistungen &amp; Webdesign (Einzelunternehmen)<br>
+          Am Hallenbad 3<br>
+          22850 Norderstedt, Deutschland<br>
+          E-Mail: <a href="mailto:kontakt@tigranpetrosyan.de">kontakt@tigranpetrosyan.de</a><br>
+          Website: <a href="https://www.tigranpetrosyan.de">https://www.tigranpetrosyan.de</a>
+        </p>
 
-<h2>3. Datenerfassung auf unserer Website</h2>
+        <h2>2. Allgemeine Hinweise zur Datenverarbeitung</h2>
+        <p>
+          Wir nehmen den Schutz Ihrer personenbezogenen Daten sehr ernst. Personenbezogene Daten sind alle Daten,
+          mit denen Sie persönlich identifiziert werden können (z. B. Name, Anschrift, E-Mail-Adresse oder IP-Adresse).
+          Die Verarbeitung erfolgt ausschließlich im Rahmen der gesetzlichen Vorschriften der DSGVO sowie des
+          Bundesdatenschutzgesetzes (BDSG).
+        </p>
 
-<h3>a) Hosting und Server-Log-Dateien</h3>
-<p>
-  Unsere Website wird über GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA /
-  für den EWR GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande) gehostet. Die Domain,
-  DNS-Verwaltung und E-Mail-Infrastruktur (kontakt@tigranpetrosyan.de) werden über die Strato AG
-  (Otto-Ostrowski-Straße 7, 10249 Berlin) bereitgestellt.
-</p>
-<p>
-  Beim Aufruf der Website erfassen die Server automatisch technische Informationen in sogenannten
-  Server-Log-Dateien (z. B. Browsertyp/-version, verwendetes Betriebssystem, Referrer-URL, Hostname des
-  zugreifenden Rechners, IP-Adresse sowie Datum und Uhrzeit der Anfrage). Rechtsgrundlage ist Art. 6 Abs. 1
-  lit. f DSGVO (berechtigtes Interesse an der technisch fehlerfreien Darstellung und Sicherheit der Website).
-</p>
+        <h2>3. Datenerfassung auf unserer Website</h2>
 
-<h3>b) Kontaktaufnahme per E-Mail, Telefon oder Messenger</h3>
-<p>
-  Wenn Sie uns per E-Mail (kontakt@tigranpetrosyan.de), Telefon oder über Plattformen wie Kleinanzeigen
-  kontaktieren, werden Ihre Angaben inklusive der angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage
-  und für den Fall von Anschlussfragen bei uns gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO
-  (Vertragsanbahnung bzw. -erfüllung) oder Art. 6 Abs. 1 lit. f DSGVO.
-</p>
+        <h3>a) Hosting und Server-Log-Dateien</h3>
+        <p>
+          Unsere Website wird über GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA /
+          für den EWR GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande) gehostet. Die Domain,
+          DNS-Verwaltung und E-Mail-Infrastruktur (kontakt@tigranpetrosyan.de) werden über die Strato AG
+          (Otto-Ostrowski-Straße 7, 10249 Berlin) bereitgestellt.
+        </p>
+        <p>
+          Beim Aufruf der Website erfassen die Server automatisch technische Informationen in sogenannten
+          Server-Log-Dateien (z. B. Browsertyp/-version, verwendetes Betriebssystem, Referrer-URL, Hostname des
+          zugreifenden Rechners, IP-Adresse sowie Datum und Uhrzeit der Anfrage). Rechtsgrundlage ist Art. 6 Abs. 1
+          lit. f DSGVO (berechtigtes Interesse an der technisch fehlerfreien Darstellung und Sicherheit der Website).
+        </p>
 
-<h2>4. Datenverarbeitung bei Aufträgen und Kleinanzeigen</h2>
-<p>
-  Bei Anfragen oder Beauftragungen über Kleinanzeigen gelten ergänzend die Datenschutzbestimmungen der
-  Kleinanzeigen GmbH. Zur Vertragserfüllung, Rechnungsstellung und Erfüllung steuerlicher
-  Aufbewahrungspflichten verarbeiten wir Ihre Stammdaten (Name, Anschrift, Kontaktdaten) sowie
-  vertragsbezogene Daten gemäß Art. 6 Abs. 1 lit. b und lit. c DSGVO.
-</p>
+        <h3>b) Kontaktaufnahme per E-Mail, Telefon oder Messenger</h3>
+        <p>
+          Wenn Sie uns per E-Mail (kontakt@tigranpetrosyan.de), Telefon oder über Plattformen wie Kleinanzeigen
+          kontaktieren, werden Ihre Angaben inklusive der angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage
+          und für den Fall von Anschlussfragen bei uns gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO
+          (Vertragsanbahnung bzw. -erfüllung) oder Art. 6 Abs. 1 lit. f DSGVO.
+        </p>
 
-<h2>5. Speicherdauer</h2>
-<p>
-  Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben
-  Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Gesetzliche
-  Aufbewahrungsfristen (insbesondere handels- und steuerrechtliche Fristen von bis zu 10 Jahren) bleiben
-  hiervon unberührt.
-</p>
+        <h2>4. Datenverarbeitung bei Aufträgen und Kleinanzeigen</h2>
+        <p>
+          Bei Anfragen oder Beauftragungen über Kleinanzeigen gelten ergänzend die Datenschutzbestimmungen der
+          Kleinanzeigen GmbH. Zur Vertragserfüllung, Rechnungsstellung und Erfüllung steuerlicher
+          Aufbewahrungspflichten verarbeiten wir Ihre Stammdaten (Name, Anschrift, Kontaktdaten) sowie
+          vertragsbezogene Daten gemäß Art. 6 Abs. 1 lit. b und lit. c DSGVO.
+        </p>
 
-<h2>6. Ihre Rechte als betroffene Person</h2>
-<p>Sie haben jederzeit das Recht:</p>
-<ul>
-  <li>Auskunft über Ihre bei uns gespeicherten personenbezogenen Daten zu verlangen (Art. 15 DSGVO),</li>
-  <li>Berichtigung unrichtiger oder Vervollständigung unvollständiger Daten zu verlangen (Art. 16 DSGVO),</li>
-  <li>Löschung Ihrer Daten zu verlangen, sofern keine gesetzlichen Pflichten entgegenstehen (Art. 17 DSGVO),</li>
-  <li>Einschränkung der Verarbeitung zu verlangen (Art. 18 DSGVO),</li>
-  <li>Datenübertragbarkeit in einem gängigen, maschinenlesbaren Format zu erhalten (Art. 20 DSGVO),</li>
-  <li>Widerspruch gegen die Verarbeitung einzulegen (Art. 21 DSGVO),</li>
-  <li>sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</li>
-</ul>
+        <h2>5. Speicherdauer</h2>
+        <p>
+          Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben
+          Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Gesetzliche
+          Aufbewahrungsfristen (insbesondere handels- und steuerrechtliche Fristen von bis zu 10 Jahren) bleiben
+          hiervon unberührt.
+        </p>
 
-<h2>7. Datensicherheit (SSL-/TLS-Verschlüsselung)</h2>
-<p>
-  Unsere Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine
-  SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile
-  Ihres Browsers.
-</p>
+        <h2>6. Ihre Rechte als betroffene Person</h2>
+        <p>Sie haben jederzeit das Recht:</p>
+        <ul>
+          <li>Auskunft über Ihre bei uns gespeicherten personenbezogenen Daten zu verlangen (Art. 15 DSGVO),</li>
+          <li>Berichtigung unrichtiger oder Vervollständigung unvollständiger Daten zu verlangen (Art. 16 DSGVO),</li>
+          <li>Löschung Ihrer Daten zu verlangen, sofern keine gesetzlichen Pflichten entgegenstehen (Art. 17 DSGVO),</li>
+          <li>Einschränkung der Verarbeitung zu verlangen (Art. 18 DSGVO),</li>
+          <li>Datenübertragbarkeit in einem gängigen, maschinenlesbaren Format zu erhalten (Art. 20 DSGVO),</li>
+          <li>Widerspruch gegen die Verarbeitung einzulegen (Art. 21 DSGVO),</li>
+          <li>sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</li>
+        </ul>
 
-<p><small>Stand: Dezember 2026</small></p>
+        <h2>7. Datensicherheit (SSL-/TLS-Verschlüsselung)</h2>
+        <p>
+          Unsere Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine
+          SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile
+          Ihres Browsers.
+        </p>
+
+        <p style="margin-top: 2rem;"><small>Stand: Dezember 2026</small></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>&copy; 2026 Tigran Petrosyan</span>
+      <a href="index.html#rechtliches">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </footer>
 
 </body>
 </html>
